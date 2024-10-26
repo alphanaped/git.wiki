@@ -5,6 +5,12 @@ Welcome to the git wiki!
 
 `git --version`
 
+## Check user name and email
+
+`git config user.name`
+
+`git config user.email`
+
 ## Configure User Name and Email
 
 `git config --global user.name "git account username"`
