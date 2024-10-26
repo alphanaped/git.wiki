@@ -18,5 +18,11 @@ Welcome to the git wiki!
 `git config --global user.email "emailOfGitAccount@gmail.com"`
 
 ## to view the remote repositories that are configured for your local repository
+
 `git remote -v`
 
+`git remote add set-url https://github.com/username/repositoryname.git`
+
+`git remote add origin https://github.com/username/repositoryname.git`
+
+`git push remote origin`
