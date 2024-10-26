@@ -8,4 +8,5 @@ Welcome to the git wiki!
 ## Configure User Name and Email
 
 `git config --global user.name "git account username"`
+
 `git config --global user.email "emailOfGitAccount@gmail.com"`
