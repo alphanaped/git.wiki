@@ -16,3 +16,7 @@ Welcome to the git wiki!
 `git config --global user.name "git account username"`
 
 `git config --global user.email "emailOfGitAccount@gmail.com"`
+
+## to view the remote repositories that are configured for your local repository
+`git remote -v`
+
